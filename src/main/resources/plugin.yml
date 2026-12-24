@@ -1,0 +1,20 @@
+name: CustomEvent
+version: '1.0'
+main: me.ghost.GhostPlugin
+api-version: '1.21'
+commands:
+  ghost:
+    description: Turn a player into a ghost, or back
+    usage: /ghost [player]
+    permission: ghost.use
+  ghostsee:
+    description: Let a player see ghosts, or take it away
+    usage: /ghostsee <player>
+    permission: ghost.see.grant
+permissions:
+  ghost.see:
+    default: false
+  ghost.see.grant:
+    default: op
+  ghost.use:
+    default: op
